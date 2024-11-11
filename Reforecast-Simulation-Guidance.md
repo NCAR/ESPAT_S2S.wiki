@@ -1,0 +1,1 @@
+Place holder for adding details on S2S simulations - model versions, forcings, timestep/resolution, output fields, etc. 
