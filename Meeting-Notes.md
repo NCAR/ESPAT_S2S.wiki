@@ -2,6 +2,11 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
 
 ***
 
+
+# January 7 2025
+* Agenda item: Discuss moving to 2 hour-long meetings per month? (One with science presentation; logistic - github stuff?) Maybe logistic meetings are heavier at the beginning, fall off further in. 
+* Canceling February meeting? (Or maybe meet two weeks after instead?) 
+
 # December 3 2024
 
 ## Agenda
