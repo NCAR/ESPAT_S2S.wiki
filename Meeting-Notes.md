@@ -90,5 +90,7 @@ Judith is still working on understanding how MPAS initialization.
 - Can Hui present on her SIMA case studies? Hopefully yes!
 - And also the ensemble spread in MPAS initialed simulations
 
+-Should we cancel the Feb 2025 meeting because of the CESM WGs. We'll revisit in January. 
+
 # November 3 2024
 Notes are on a shared [google doc](https://docs.google.com/document/d/1ovtXONRwnL_ZvGVQ9mMI-49MDDo-dcI7vYCX9Ihkbco/edit?usp=sharing).
