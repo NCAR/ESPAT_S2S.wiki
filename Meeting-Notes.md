@@ -80,9 +80,11 @@ Judith is still working on understanding how MPAS initialization.
 - Link the basic workflow from the ESPWG
 - We do need to update for ERA5 initialization
 - For next meeting: A discussion on how to provide the ensemble spread in MPAS initialed simulations.
+- Should we use github discussions?
+- Let's prototype it with the land-atmosphere metrics discussions
 
-
-
+- Our action items will now be displayed on the projects board
+- They can be in various states such as 'new', 'to do', 'in process', 'completed' etc.
 
 # November 3 2024
 Notes are on a shared [google doc](https://docs.google.com/document/d/1ovtXONRwnL_ZvGVQ9mMI-49MDDo-dcI7vYCX9Ihkbco/edit?usp=sharing).
