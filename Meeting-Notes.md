@@ -9,11 +9,12 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
 * Review of action items 
 * Core project updates (Zhe and Meg)
 * Focus topic: GitHub for collaboration and organization
-* Coree project update (Judith) 
+* Core project update (Judith) 
+* Suggestions for Jan topic? (Tues, Jan 7th)
  
 ## Notes 
 _Note-taker: Rich_
-* Suggested note taking rotation: Rich (today), Sasha (Jan), Judith (Feb), Sebastian (Mar), Hui (Apr), Brett (May), Zhe (Jun), Steve (Jul), Abby (Aug), Yaga (Sep), James (Oct), 
+* Suggested note taking rotation: Rich (today), Meg (Jan), Judith (Feb), Sebastian (Mar), Hui (Apr), Brett (May), Zhe (Jun), Steve (Jul), Abby (Aug), Yaga (Sep), James (Oct), Sasha (Nov)
 
 
 
