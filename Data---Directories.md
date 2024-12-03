@@ -1,5 +1,9 @@
 An evolving list of simulations, their descriptions, and where to find data on /glade. 
 
+## Observational Datasets
+* FLUXNET2015 dataset: https://fluxnet.org/data/fluxnet2015-dataset/
+* Also have a compiled version in netcdf stored on Derecho
+
 ## CESM2 S2S Reforecasts 
 * Original S2S reforecasts: 
 * Runs with climatological land: 
