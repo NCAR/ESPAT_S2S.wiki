@@ -79,7 +79,7 @@ Judith is still working on understanding how MPAS initialization.
 - Can we have guidance on the workflow for s2s simulations?
 - Link the basic workflow from the ESPWG
 - We do need to update for ERA5 initialization
-
+- For next meeting: A discussion on how to provide the ensemble spread in MPAS initialed simulations.
 
 
 
