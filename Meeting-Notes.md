@@ -18,7 +18,17 @@ _Note-taker: Rich_ @swrneale
 
 Present: Meg, Yaga, Rich, Steve, Hui, Sebastian, Zhe, Sasha, Brett
 
+- We'll work though the meeting members to take notes if possible
+- Sign on to the github repo. [https://github.com/NCAR/ESPAT_S2S/](https://github.com/NCAR/ESPAT_S2S/) - all were able to
 
+* Action items
+-These will be displayed on the project page
+
+1. Determine best approach for MPAS forcing
+- We'll go with ERA5 (Yaga)
+- Workflow: We will go with ECFLOW job scheduling (it used to be CYLC: setup, keeps track of multiple runs, timing information etc.) (**item closed**)
+
+2. Input a bit more granularity
 
 
 
