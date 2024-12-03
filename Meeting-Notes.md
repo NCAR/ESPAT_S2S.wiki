@@ -13,7 +13,7 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
 * Suggestions for Jan topic? (Tues, Jan 7th)
  
 ## Notes 
-_Note-taker: Rich_
+_Note-taker: Rich_ @swrneale
 * Suggested note taking rotation: Rich (today), Meg (Jan), Judith (Feb), Sebastian (Mar), Hui (Apr), Brett (May), Zhe (Jun), Steve (Jul), Abby (Aug), Yaga (Sep), James (Oct), Sasha (Nov)
 
 
