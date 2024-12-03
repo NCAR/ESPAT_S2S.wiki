@@ -86,5 +86,9 @@ Judith is still working on understanding how MPAS initialization.
 - Our action items will now be displayed on the projects board
 - They can be in various states such as 'new', 'to do', 'in process', 'completed' etc.
 
+5. Ideas for topics at the January meeting?
+- Can Hui present on her SIMA case studies? Hopefully yes!
+- And also the ensemble spread in MPAS initialed simulations
+
 # November 3 2024
 Notes are on a shared [google doc](https://docs.google.com/document/d/1ovtXONRwnL_ZvGVQ9mMI-49MDDo-dcI7vYCX9Ihkbco/edit?usp=sharing).
