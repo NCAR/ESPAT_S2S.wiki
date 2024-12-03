@@ -41,7 +41,7 @@ Zhe's talk
 - It is a modification of existing realistic ICs
 - Start dates are consistent with Meg and Hui's focus time
 - Metrics are being developed to get a quick sense of model behavior
-- Temperature biases
+- For temperature biases:
 - Warmer NOAH-MP model is generally warmer (compared to NOAH and ERA5), even though it starts with a colder temperature
 - Biases at t=0 zero at close to 3K in NOAH-MP and only about 1K colder in NOAH
 - We are analyzing global 2-m temperature over land.
@@ -54,6 +54,15 @@ Zhe's talk
 - LoCO metrics: 1, terrestrial leg, 2., atmospheric leg
 - 1. Sensible heat flux can elevate LCL greater than observed (ARM site, central Oklahoma)
 - For the wet vs dry IC comparison there is stronger terrestrial leg coupling in NOAH-MP and stronger evaporation fraction SWC % 
+- Will process global FluxNET data for a better comparison with these simulations.
+- Regional coupling strengths:
+- N. America: NOAH-MP changes from -ve land atmosphere coupling (NOAH) to stronger positive coupling.
+- Summary:
+- Models are out of the box
+- Model-MP warmer and with stronger coupling strength compare to NOAH
+- Next steps:
+- Code review of MPAS-NOAA-MP
+- Comprehensive evaluation and model benchmarking of MPAS-NoahMP 
 
 
 # November 3 2024
