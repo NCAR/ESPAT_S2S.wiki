@@ -32,16 +32,23 @@ Present: Meg, Yaga, Rich, Steve, Hui, Sebastian, Zhe, Sasha, Brett
 - Domi was requesting more detail in their deliverable list (monthly to quarterly)
 - People will continue to populate Meg's document 
 
-Core project update (She and Meg)
+### Core project update (Zhe and Meg)
 Zhe's talk
-- Focus on 2 land models (NOAA-MP coupled into MPAS version5 - new version)
+- Focus on 2 land models (NOAA-MP coupled into MPAS version 5 - new version)
 - Overview of differences between simulations with each
 - 2-month long simulations 2021 summer (Jun/Jul)
 - Test soil moisture in the initial conditions (dry and wet states) 
-- It is a modification of existing ICs
-
-
-
+- It is a modification of existing realistic ICs
+- Start dates are consistent with Meg and Hui's focus time
+- Metrics are being developed to get a quick sense of model behavior
+- Temperature biases
+- Warmer NOAH-MP model is generally warmer (compared to NOAH and ERA5), even though it starts with a colder temperature
+- Biases at t=0 zero at close to 3K in NOAH-MP and only about 1K colder in NOAH
+- We are analyzing global 2-m temperature over land.
+- Focusing on North America for the sensitivity experiments
+- Noah-MP is much warmer in the central and east US compare to to NOAH for the whole simulation period, getting worse with time
+- Vertical soil resolution the same between NOAH and NOAH-MP
+- Worth noting the IC's come from GFS and not ERA5
 
 
 # November 3 2024
