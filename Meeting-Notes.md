@@ -19,7 +19,7 @@ _Note-taker: Rich_ @swrneale
 Present: Meg, Yaga, Rich, Steve, Hui, Sebastian, Zhe, Sasha, Brett
 
 - We'll work though the meeting members to take notes if possible
-- Sign on to the github repo. [https://github.com/NCAR/ESPAT_S2S/](https://github.com/NCAR/ESPAT_S2S/) - all were able to
+- Sign on to the github repo. [https://github.com/NCAR/ESPAT_S2S/](https://github.com/NCAR/ESPAT_S2S/) - all staff were able to access it
 
 * Action items
 -These will be displayed on the project page
@@ -29,6 +29,18 @@ Present: Meg, Yaga, Rich, Steve, Hui, Sebastian, Zhe, Sasha, Brett
 - Workflow: We will go with ECFLOW job scheduling (it used to be CYLC: setup, keeps track of multiple runs, timing information etc.) (**item closed**)
 
 2. Input a bit more granularity
+- Domi was requesting more detail in their deliverable list (monthly to quarterly)
+- People will continue to populate Meg's document 
+
+Core project update (She and Meg)
+Zhe's talk
+- Focus on 2 land models (NOAA-MP coupled into MPAS version5 - new version)
+- Overview of differences between simulations with each
+- 2-month long simulations 2021 summer (Jun/Jul)
+- Test soil moisture in the initial conditions (dry and wet states) 
+- It is a modification of existing ICs
+
+
 
 
 
