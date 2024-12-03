@@ -52,7 +52,7 @@ Zhe's talk
 - There are significant regional differences in the SM sensitivity experiments
 - NOAH lumps surface quantities into one state for albedo that can be tuned. NOAH-MP has separate considerations of the land surface and vegetation
 - LoCO metrics: 1, terrestrial leg, 2., atmospheric leg
-- 1. Sensible heat flux can elevate LCL greater than observed (ARM site, central Oklahoma)
+- Sensible heat flux can elevate LCL greater than observed (ARM site, central Oklahoma)
 - For the wet vs dry IC comparison there is stronger terrestrial leg coupling in NOAH-MP and stronger evaporation fraction SWC % 
 - Will process global FluxNET data for a better comparison with these simulations.
 - Regional coupling strengths:
