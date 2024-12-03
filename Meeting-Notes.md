@@ -32,6 +32,7 @@ Present: Meg, Yaga, Rich, Steve, Hui, Sebastian, Zhe, Sasha, Brett
 - Domi was requesting more detail in their deliverable list (monthly to quarterly)
 - People will continue to populate Meg's document 
 
+3.
 ### Core project update (Zhe and Meg)
 Zhe's talk
 - Focus on 2 land models (NOAA-MP coupled into MPAS version 5 - new version)
@@ -63,6 +64,25 @@ Zhe's talk
 - Next steps:
 - Code review of MPAS-NOAA-MP
 - Comprehensive evaluation and model benchmarking of MPAS-NoahMP 
+- Could use CESM initialized experiments for a parallel comparison with a similar soil moisture sensitivity
+- Action: Meg and Sasha will try to change the SM ICs to examine these sensitivities
+
+Due to time will push most of Meg's update until January.
+Judith is still working on understanding how MPAS initialization.
+
+4. What do people feel about workflow, github or gdocs for notes?
+- Google docs seems easier to comment on
+- Let Domi know to set up templates for future meetings
+- Baseline information about datasets, run setups, runs etc., should it be on the wiki? - yes
+- People need to submit their run info here, could it be an issue?
+- Meg will set up a template
+- Issues could also be used for other tasks, we'll see how it goes
+- Can we have guidance on the workflow for s2s simulations?
+- Link the basic workflow from the ESPWG
+- We do need to update for ERA5 initialization
+
+
+
 
 
 # November 3 2024
