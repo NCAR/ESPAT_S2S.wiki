@@ -7,7 +7,7 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
 ## Agenda
 * Quick item: note taking
 * Review of action items 
-* Core project updates (Zhe and Meg)
+* Core project updates (Zhe and Meg) [[slides](https://docs.google.com/presentation/d/1ILPTrw_FTeFvflBmf6IW6IN4r-dVEt2yMMx3MkVVjko/edit?usp=sharing)]
 * Focus topic: GitHub for collaboration and organization
 * Core project update (Judith) 
 * Suggestions for Jan topic? (Tues, Jan 7th)
