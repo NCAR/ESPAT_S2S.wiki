@@ -32,8 +32,7 @@ Present: Meg, Yaga, Rich, Steve, Hui, Sebastian, Zhe, Sasha, Brett
 - Domi was requesting more detail in their deliverable list (monthly to quarterly)
 - People will continue to populate Meg's document 
 
-3.
-### Core project update (Zhe and Meg)
+3. Core project update (Zhe and Meg)
 Zhe's talk
 - Focus on 2 land models (NOAA-MP coupled into MPAS version 5 - new version)
 - Overview of differences between simulations with each
