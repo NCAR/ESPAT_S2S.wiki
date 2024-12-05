@@ -12,8 +12,8 @@ An evolving list of simulations, their descriptions, and where to find data on /
 
 ## CESM2 Climatological Runs 
 Uses the same code base as the CESM2 S2S runs (/glade/u/home/ssfcst/cesm2.1.5)
-*Main directory: /glade/campaign/cgd/tss/people/mdfowler/LandAtmCoupling_longRuns
-*See issues for details of individual simulations (TBD)
+* Main directory: /glade/campaign/cgd/tss/people/mdfowler/LandAtmCoupling_longRuns
+* See issues for details of individual simulations (TBD)
 
 ## ??
 
