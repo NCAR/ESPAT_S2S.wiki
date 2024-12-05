@@ -6,15 +6,14 @@ An evolving list of simulations, their descriptions, and where to find data on /
 * ERA5 (25 km, hourly) is on RDA: /glade/campaign/collections/rda/data/ds633
 
 ## CESM2 S2S Reforecasts 
-* Original S2S reforecasts: 
-* Runs with climatological land: 
+* Original S2S reforecasts: /glade/campaign/cesm/development/cross-wg/S2S/CESM2/S2SHINDCASTS/
+* Runs with climatological land: /glade/campaign/cesm/development/cross-wg/S2S/CESM2/S2SHINDCASTSclimoLND
 
 
 ## CESM2 Climatological Runs 
-Uses the same code base as the CESM2 S2S runs ()
-* AMIP (land+atm coupled), F2000climo: 
-* AMIP (land+atm coupled), FHIST: 
-* Land-only (data atm): 
+Uses the same code base as the CESM2 S2S runs (/glade/u/home/ssfcst/cesm2.1.5)
+*Main directory: /glade/campaign/cgd/tss/people/mdfowler/LandAtmCoupling_longRuns
+*See issues for details of individual simulations (TBD)
 
 ## ??
 
