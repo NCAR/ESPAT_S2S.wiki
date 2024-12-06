@@ -2,7 +2,8 @@ An evolving list of simulations, their descriptions, and where to find data on /
 
 ## Observational Datasets
 * FLUXNET2015 dataset: https://fluxnet.org/data/fluxnet2015-dataset/
-* Also have a compiled version in netcdf stored on Derecho
+> * CSV files/directories are stored here: /glade/campaign/cgd/tss/people/mdfowler/FLUXNET2015 
+> * Also have a compiled version in netcdf stored on Derecho (being developed)
 * ERA5 (25 km, hourly) is on RDA: /glade/campaign/collections/rda/data/ds633
 
 ## CESM2 S2S Reforecasts 
