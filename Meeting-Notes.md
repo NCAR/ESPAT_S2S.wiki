@@ -20,7 +20,7 @@ _Note-taker: Meg_ @megandevlan
 
 _Present_: Meg, 
 
-Notes are on a [shared google doc](https://docs.google.com/document/d/1KOmDyqKokWTVbIqw7CLhdjJFHQ-pSV3ILkkUzs6plfE/edit?usp=sharing). 
+Notes are on a [shared google doc](https://docs.google.com/document/d/1hUMq0ePeLjWUENUA1KzGkEb3qtegQWYMwt3IJVBjiTA/edit?usp=sharing). 
 
 
 # December 3 2024
