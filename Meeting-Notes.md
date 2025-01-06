@@ -6,8 +6,16 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
 
 
 # January 7 2025
-* Agenda item: Discuss moving to 2 hour-long meetings per month? (One with science presentation; logistic - github stuff?) Maybe logistic meetings are heavier at the beginning, fall off further in. 
-* Canceling February meeting? (Or maybe meet two weeks after instead?) 
+
+## Agenda
+* Announcements: 
+   * Workshop with NOAA on land-atmosphere interactions scheduled for June 16th-18th 
+   * February ESPWG: Feb 3-6th; suggest rescheduling ESPAT S2S meeting from Feb 4 to Feb 18th 
+   * Cadence of meetings: monthly (1.5 hours) vs. bi-weekly (1 hour, alternate science and logistics?) 
+* Review of action items
+* Core project update: Meg 
+* Focus topic: Hui - SIMA-MPAS initial diagnostics/lead-dependent diagnostics discussion 
+
 
 # December 3 2024
 
