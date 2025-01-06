@@ -13,7 +13,7 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
    * February ESPWG: Feb 3-6th; suggest rescheduling ESPAT S2S meeting from Feb 4 to Feb 18th 
    * Cadence of meetings: monthly (1.5 hours) vs. bi-weekly (1 hour, alternate science and logistics?) 
 * Review of action items
-* Core project update: Meg [_link to slides?_]
+* Core project update: Meg [_[link to slides](https://docs.google.com/presentation/d/1k2sP33iDpw_W7Iv0qpxDSB4hQnZpWrzEkkzz28OZDZA/edit?usp=sharing)_]
 * Focus topic: Hui - SIMA-MPAS initial diagnostics/lead-dependent diagnostics discussion [_link to slides?_]
 
 _Note-taker: Meg_ @megandevlan
