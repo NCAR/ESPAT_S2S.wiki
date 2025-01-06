@@ -6,7 +6,6 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
 
 
 # January 7 2025
-_Note taker: Meg_
 
 ## Agenda
 * Announcements: 
@@ -16,6 +15,12 @@ _Note taker: Meg_
 * Review of action items
 * Core project update: Meg 
 * Focus topic: Hui - SIMA-MPAS initial diagnostics/lead-dependent diagnostics discussion 
+
+_Note-taker: Meg_ @megandevlan
+
+_Present_: Meg, 
+
+Notes are on a [shared google doc](https://docs.google.com/document/d/1KOmDyqKokWTVbIqw7CLhdjJFHQ-pSV3ILkkUzs6plfE/edit?usp=sharing). 
 
 
 # December 3 2024
