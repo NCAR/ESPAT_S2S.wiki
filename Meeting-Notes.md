@@ -6,6 +6,7 @@ Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPA
 
 
 # January 7 2025
+_Note taker: Meg_
 
 ## Agenda
 * Announcements: 
