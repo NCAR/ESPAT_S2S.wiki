@@ -1,4 +1,4 @@
-Welcome to the ESPAT_S2S wiki! Here you can find meeting notes from monthly ESPAT S2S working group meetings. 
+**Welcome to the ESPAT_S2S wiki!** Here you can find agendas and links to meeting notes from monthly ESPAT S2S working group meetings. 
 
 Note-taking rotation: Rich (Dec), Meg (Jan), Judith (Feb), Sebastian (Mar), Hui (Apr), Brett (May), Zhe (Jun), Steve (Jul), Abby (Aug), Yaga (Sep), James (Oct), Sasha (Nov)
 
