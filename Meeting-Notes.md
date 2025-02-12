@@ -8,7 +8,7 @@ Note-taking rotation: Rich (Dec), Meg (Jan), Judith (Feb), Sebastian (Mar), Hui 
 
 ## Agenda
 * Announcements
-* Debrief of ESPWG presentations/discussions - Meg
+* Debrief of ESPWG presentations/discussions
 * Review of action items 
 * Focus topic: Judith - perfect model comparison; initialization drift and model error [_link to slides?_]
 
