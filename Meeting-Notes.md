@@ -4,6 +4,15 @@ Note-taking rotation: Rich (Dec), Meg (Jan), Judith (Feb), Sebastian (Mar), Hui 
 
 ***
 
+# February 18 2025
+
+## Agenda
+* Debrief of ESPWG presentations/discussions - Meg
+* Review of action items 
+* Focus topic: Judith - perfect model comparison; initialization drift and model error [_link to slides?_]
+
+_Note-taker: 
+_Present_:
 
 # January 7 2025
 
@@ -18,7 +27,7 @@ Note-taking rotation: Rich (Dec), Meg (Jan), Judith (Feb), Sebastian (Mar), Hui 
 
 _Note-taker: Meg_ @megandevlan
 
-_Present_: Meg, 
+_Present_: Meg, Yaga, Rich, Hui, Steve, Sasha, Judith, Zhe, Cenlin, Abby 
 
 Notes are on a [shared google doc](https://docs.google.com/document/d/1hUMq0ePeLjWUENUA1KzGkEb3qtegQWYMwt3IJVBjiTA/edit?usp=sharing). 
 
