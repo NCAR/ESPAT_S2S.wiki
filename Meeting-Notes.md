@@ -16,7 +16,7 @@ _Note-taker_:
 
 _Present_:
 
-Notes are on a [shared google doc](https://docs.google.com/document/d/1hUMq0ePeLjWUENUA1KzGkEb3qtegQWYMwt3IJVBjiTA/edit?usp=sharing). 
+Notes are on a [shared google doc](https://docs.google.com/document/d/178bMowh2rgvEY8XVrdhLbPJ3hMum9ARZBlNQsdzx2fQ/edit?usp=sharing). 
 
 
 # January 7 2025
