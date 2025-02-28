@@ -1,5 +1,4 @@
-Place holder for adding details on S2S simulations - model versions, forcings, timestep/resolution, output fields, etc. 
-
+# Experiments
 **CESM(CAM6) S2S Initial Conditions**
 
 | Component  | Source                                     |Derecho Location
@@ -13,6 +12,9 @@ Place holder for adding details on S2S simulations - model versions, forcings, t
 **Hindcast Output**: /glade/campaign/cesm/development/cross-wg/S2S/CESM2/S2SHINDCASTS
 
 **More information here**: https://www.cesm.ucar.edu/working-groups/earth-system/simulations/subseasonal-reforecasts-forecasts
+
+# Analysis
+* Data processing: Concatenate data, compute lead dependent climatology and anomalies https://github.com/sglanvil/scripts_S2SforESP/blob/main/concatenate_data_S2SforESP.ipynb 
 
 
 
