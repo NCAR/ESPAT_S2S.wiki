@@ -3,6 +3,13 @@
 Note-taking rotation: Rich (Dec), Meg (Jan), Cenlin (Feb), Steve (Mar), Hui (Apr), Brett (May), Zhe (Jun), Sebastian (Jul), Abby (Aug), Yaga (Sep), James (Oct), Sasha (Nov)
 
 ***
+# May 6 2025
+## Agenda
+* Announcements & Wins 
+* Review of action items 
+* Focus Topic: Core project update (Zhe & Meg) 
+
+Notes are on a [shared google doc](https://docs.google.com/document/d/1_MwR0CoezqJYSdmrU2GfpgCDaxhnMxJPSzk94p9UHKo/edit?usp=sharing). 
 
 
 # March 4 2025
