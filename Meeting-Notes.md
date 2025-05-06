@@ -3,6 +3,7 @@
 Note-taking rotation: Rich (Dec), Meg (Jan), Cenlin (Feb), Steve (Mar), Hui (Apr), Brett (May), Zhe (Jun), Sebastian (Jul), Abby (Aug), Yaga (Sep), James (Oct), Sasha (Nov)
 
 ***
+
 # May 6 2025
 ## Agenda
 * Announcements & Wins 
